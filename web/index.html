@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="/bob.png"><title>UniAssist · Aide aux étudiants</title><link rel="stylesheet" href="/style.css"><script defer src="/chat.js"></script><script defer src="/bob.js"></script></head>
+<body>
+<header>
+  <div class="strip"><div class="wrap">UniAssist <span>Démo indépendante</span></div></div>
+  <div class="wrap top">
+    <a href="https://u-paris.fr/"><img class="brand" src="/logo.png" alt="Université Paris Cité"></a>
+    <nav aria-label="Université Paris Cité">
+      <a href="https://u-paris.fr/">Université</a>
+      <a href="https://u-paris.fr/formation/" class="active">Formation</a>
+      <a href="https://u-paris.fr/recherche/">Recherche</a>
+      <a href="https://u-paris.fr/international/">International</a>
+    </nav>
+    <a class="catalogue" href="https://odf.u-paris.fr/">Catalogue <span aria-hidden="true">↗︎</span></a>
+  </div>
+</header>
+<main>
+  <div class="wrap crumb"><a href="https://u-paris.fr/">Accueil</a> <span>›</span> <a href="https://u-paris.fr/formation/">Formation</a> <span>›</span> Aide aux étudiants</div>
+  <section class="hero">
+    <figure><img src="/campus.jpg" alt="Cour du campus des Grands Moulins"></figure>
+    <div class="wrap"><div class="intro">
+      <div class="kicker">Aide aux étudiants</div>
+      <h1>À tes côtés <br>à chaque étape</h1>
+      <p>Du premier choix après le bac au doctorat, Bob t’aide à trouver ta formation, à découvrir tes cours et à préparer tes démarches.</p>
+      <button class="primary opener"><img src="/bob.png" alt=""> Discuter avec Bob <span aria-hidden="true">→</span></button>
+    </div></div>
+  </section>
+  <section class="wrap topics"><h2>Par où commencer ?</h2>
+    <div class="cards">
+      <button data-q="Trouver une formation"><svg viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5zM6 10v6q6 5 12 0v-6M22 8v8"/></svg>Choisir une formation</button>
+      <button data-q="Voir les cours"><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Explorer les cours</button>
+      <button data-q="Mes démarches"><svg viewBox="0 0 24 24"><path d="M8 4H4v18h16V4h-4M8 2h8v4H8zM8 14l3 3 5-6"/></svg>Candidatures et inscriptions</button>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">UniAssist · Prototype indépendant de l’université</div></footer>
+<button id="bubble" title="Bob · Cliquer pour ouvrir, glisser ou utiliser les flèches pour déplacer" aria-label="Ouvrir Bob, assistant étudiant" aria-controls="panel" aria-expanded="false"><img src="/bob.png" alt="" draggable="false"></button>
+<section id="panel" role="dialog" aria-labelledby="chatname" hidden>
+<div class="chathead"><img src="/bob.png" alt="" class="headbot"><div><h2 id="chatname">Bob</h2><small id="mode">Assistant étudiant</small></div><button id="expand" aria-label="Agrandir le chat" aria-pressed="false">⤢</button><button id="fresh" title="Nouvelle conversation" aria-label="Nouvelle conversation">↺</button><button id="close" title="Réduire" aria-label="Réduire le chat">−</button></div>
+<div id="feed" role="log" aria-live="polite" tabindex="0"></div><p id="status" role="status"></p>
+<form id="composer"><label class="sr" for="question">Votre question</label><textarea id="question" maxlength="2000" rows="1" placeholder="Pose ta question…"></textarea><button id="send" aria-label="Envoyer" type="submit">↑</button></form>
+<div id="chattools">
+  <label id="privateMode" hidden title="Utiliser uniquement le catalogue local pour les prochaines questions"><input type="checkbox" id="localOnly"> Questions en local</label>
+  <button id="review">Donner un avis</button>
+</div>
+<form id="feedback" aria-labelledby="ftitle" hidden><h3 id="ftitle">Ton retour sur Bob</h3><label for="kind">Type de retour</label><select id="kind"><option value="avis">Donner un avis</option><option value="probleme">Signaler un problème</option></select><label for="note">Ton message</label><textarea id="note" rows="5" maxlength="2000" required placeholder="Qu’aimerais-tu nous dire ?"></textarea><small>La catégorie et ton commentaire sont enregistrés sur cet ordinateur et peuvent être transmis par courriel. Évite les données personnelles.</small><p id="fstatus" role="status"></p><div><button id="back" type="button">Retour au chat</button><button class="primary" id="submit-feedback">Envoyer</button></div></form>
+</section></body></html>

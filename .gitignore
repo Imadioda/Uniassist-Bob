@@ -1,0 +1,48 @@
+# Credentials and machine-specific settings
+/config.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*service-account*.json
+/secrets/
+
+# Local feedback, runtime data and release packages
+*.db
+*.db-*
+*.sqlite*
+*.npz
+*.onnx
+*.zip
+*.tar.gz
+/data/
+/uniassist-10/
+/dist/
+
+# Only the reproducible inputs and replay scripts belong in Git.
+# Keep historical reports, responses, diagnostics and the old one-off tools local.
+/evaluation/*
+!/evaluation/questions.txt
+!/evaluation/v2/
+/evaluation/v2/*
+!/evaluation/v2/controle.json
+!/evaluation/v2/http40.py
+!/evaluation/v2/mesurer.py
+!/evaluation/v2/rejouer.py
+!/evaluation/v2/libre.py
+
+# Python, editor and OS state
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.coverage
+*.log
+.DS_Store
+.vscode/
+.idea/

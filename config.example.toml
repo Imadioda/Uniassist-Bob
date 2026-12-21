@@ -1,0 +1,25 @@
+# Optional. Run python lancer.py to choose a provider and model interactively.
+# To bypass the menu, copy this file to config.toml and run python lancer.py --config.
+# Never put API keys here. Use the visible terminal prompt or a provider-specific environment variable.
+#
+# provider                key variable
+# gemini                  GEMINI_API_KEY
+# openai                  OPENAI_API_KEY
+# anthropic               ANTHROPIC_API_KEY
+# mistral                 MISTRAL_API_KEY
+# chat-completions        UNIASSIST_CHAT_API_KEY
+#
+# Leave model empty for Gemini Auto Flash, or pin an exact ID such as
+# "gemini-3.5-flash-lite". Other providers require an exact model ID.
+# GEMINI_MODEL overrides the value below for Gemini.
+provider = "gemini"
+model = ""
+
+# For another built-in provider, replace BOTH settings above. Example:
+# provider = "anthropic"
+# model = "your-model-id"
+
+# For a custom Chat Completions provider, replace the settings with ALL three lines.
+# provider = "chat-completions"
+# model = "your-model-id"
+# endpoint = "https://api.example.org/v1/chat/completions"

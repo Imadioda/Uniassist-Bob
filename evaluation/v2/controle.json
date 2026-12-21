@@ -1,0 +1,1837 @@
+[
+  {
+    "group": "anciens jeux",
+    "question": "J’hésite entre les licences d’histoire et de psychologie. Ont-elles un campus en commun ?",
+    "required": [
+      "Grands Moulins"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Can I study law at bachelor level, and on which campus?",
+    "required": [
+      "Malakoff"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels cours en S2 de licence de physique ?",
+    "required": [
+      "Semestre 02"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Je veux étudier le cinéma. Est-ce que la licence Arts du spectacle propose un parcours qui correspond ?",
+    "required": [
+      "Cinéma"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quel est le campus du master sciences cognitives ?",
+    "required": [
+      "Saint Germain des Prés"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Which doctoral school covers linguistics?",
+    "required": [
+      "660"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Je suis en L1 d’histoire, c’est quoi les matières du premier semestre ?",
+    "required": [
+      "Sources de l'histoire"
+    ],
+    "source": "",
+    "avoid": [
+      "Semestre 02"
+    ]
+  },
+  {
+    "group": "anciens jeux",
+    "question": "I want to do a PhD in astronomy. Which school should I look at?",
+    "required": [
+      "127"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Je vise le droit privé. Ça se passe à Malakoff ou ailleurs ?",
+    "required": [
+      "Malakoff"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Où se situe la licence de physique ?",
+    "required": [
+      "Grands Moulins"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Licence de lettres : on a le détail des cours ?",
+    "required": [
+      "fiche officielle"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Sur quel campus a lieu le master de santé publique ?",
+    "required": [
+      "Bichat"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Je voudrais une licence pro pour travailler en bibliothèque, ça existe ?",
+    "required": [
+      "bibliothèques"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Which doctoral school covers the sciences du langage?",
+    "required": [
+      "660"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Licence pro autour du livre : quels choix ?",
+    "required": [
+      "documentation",
+      "édition"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Show me doctoral schools in astronomy",
+    "required": [
+      "127"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Où se situe la licence de droit ?",
+    "required": [
+      "Malakoff"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Which campus for a bachelor in psychology?",
+    "required": [
+      "Boulogne"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels enseignements en S1 de licence Arts du spectacle ?",
+    "required": [
+      "Histoire du cinéma muet",
+      "Semestre 01"
+    ],
+    "source": "",
+    "avoid": [
+      "Semestre 02"
+    ]
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels parcours propose le master Cinéma et audiovisuel ?",
+    "required": [
+      "Etudes cinématographiques"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quel est le campus de la licence de chimie ?",
+    "required": [
+      "fiche officielle"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Un BUT informatique, ça existe ?",
+    "required": [
+      "Informatique"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Est-ce qu’il existe un double master en cinéma ?",
+    "required": [
+      "Cinéma et audiovisuel"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quelle école doctorale pour les sciences du langage ?",
+    "required": [
+      "660"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels masters en droit ?",
+    "required": [
+      "Droit privé",
+      "Droit public"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quelles licences dans le domaine Arts, Lettres, Langues ?",
+    "required": [
+      "Lettres",
+      "Arts du spectacle"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quelles licences en dragonologie ?",
+    "required": [
+      "Aucun intitulé"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels sont les masters en bio ?",
+    "required": [
+      "Biologie informatique",
+      "Ingénierie de plateforme en biologie"
+    ],
+    "source": "",
+    "avoid": [
+      "semestre"
+    ]
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels sont les modules du master bioinformatique ?",
+    "required": [
+      "Enzymologie",
+      "Au choix",
+      "Stage",
+      "Ingénierie de plateforme en biologie",
+      "Biologie informatique"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels modules en S3 du MLSD ?",
+    "required": [
+      "Clustering",
+      "3 parmi 4",
+      "Data engineering"
+    ],
+    "source": "",
+    "avoid": [
+      "semestre 1",
+      "semestre 2",
+      "semestre 4"
+    ]
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Combien de crédits vaut Deep Learning I en MLSD ?",
+    "required": [
+      "Deep Learning I",
+      "3 ECTS"
+    ],
+    "source": "",
+    "avoid": [
+      "semestre",
+      "25 h"
+    ]
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Deep Learning I en MLSD, ça représente combien d'heures ?",
+    "required": [
+      "Deep Learning I",
+      "25 h"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Avec quels diplômes peut-on rejoindre le master Biologie informatique ?",
+    "required": [
+      "licence de bioinformatique",
+      "licence informatique"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Comment obtenir un certificat de scolarité ?",
+    "required": [
+      "certificat de scolarité",
+      "Mon Dossier Web"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Il me faut un papier qui prouve que je suis étudiant.",
+    "required": [
+      "certificat de scolarité",
+      "Mon Dossier Web"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Où récupérer un certificat de scolarité d'une année antérieure ?",
+    "required": [
+      "Mon Dossier Web",
+      "certificat de scolarité",
+      "antérieures"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Peut-on transmettre les justificatifs par email ou courrier ?",
+    "required": [
+      "PJ WEB",
+      "uniquement en ligne"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "On m'a volé ma carte de la fac, comment en avoir une autre ?",
+    "required": [
+      "duplicata",
+      "formulaire en ligne"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Ma photo a été rejetée. Où est indiqué le motif ?",
+    "required": [
+      "motif",
+      "PJ WEB",
+      "pièce concernée"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "anciens jeux",
+    "question": "Quels modules au semestre 3 ?",
+    "required": [
+      "parcours"
+    ],
+    "source": "",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « langages formels et IA génératives » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/mathematiques-et-informatique-appliquees-aux-sciences-humaines-et-sociales-miashs-K2VOC9SI.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Mémoire et stage (200h) : combien de crédits ?",
+    "required": [
+      "12"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/sciences-de-l-education-et-de-la-formation-K49QYB7L.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Droit de la bioéthique : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/droit-de-la-sante-K2NDIGMH.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Qualité des soins évaluation des pratiques : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-pour-la-sante-K2VO67R0.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Économie sociale et solidaire ?",
+    "required": [
+      "1.5"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/metiers-des-etudes-du-conseil-et-de-l-intervention-K2VOC5NX.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Ateliers expérimentaux du MNHN ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/biologie-moleculaire-et-cellulaire-K2VOBQ5P.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Conférences professionnelles / les métiers de l'intervention et leurs contextes : combien de crédits ?",
+    "required": [
+      "1.5"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Physiologie et physiopathologie humaine des grands systèmes » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-de-la-vie-K2VOD4MO.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module History and Civilization ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/histoire-civilisations-patrimoine-K2VNW9AR.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Anthropologie générale » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Etude de cas (Etud2K) ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/toxicologie-et-ecotoxicologie-K2VOC12D.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Religion, migrations, ethnicité » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Circulation Pulmonaire » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/biologie-integrative-et-physiologie-K2NDQ0IC.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Subatomique et physique des particules (Nuclear and particle physics ) : combien de crédits ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Penser le et la politique : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module TP4 : Génétique du Développement de la Drosophile ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/genetique-K4E6EFKL.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Méthodologies d'enquête ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-de-l-education-et-de-la-formation-K56MSQV8.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Anthropologie des religions » ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Complex Networks : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Stratégie de contenu web : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/management-K2NDHYBC.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Connaissance des différents publics ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/staps-education-motricite-em-KI4NHZRH.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Inférence causale : combien de crédits ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sante-publique-K2NDGZO3.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Géométrie différentielle ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/mathematiques-et-applications-K2VO47PM.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Projet Personnel Etudiant ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-biomedicales-K49PSP8F.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE CM Actualité de la profession : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/psychologie-psychopathologie-clinique-psychanalytique-K2NDL4CM.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE UE 4. Scientific writing : combien de crédits ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-litteratures-et-civilisations-etrangeres-et-regionales-etudes-anglophones-K2VO577S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Bases de biologie humaine : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-pour-la-sante-K2VO67R0.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Aspects émotionnels de l'intervention en sport-santé » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/activite-physique-adaptee-et-sante-K5C7ZDOA.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Fondamentaux Physico-chimie/microbiologie et mécanique des fluides » ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/risques-et-environnement-K2VO4OKG.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Atelier d'élaboration du projet de mémoire ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Approches transversales : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/traduction-interpretation-K6JMSAFS.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Sémiologie du discours » ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/sciences-du-langage-K2VO6CVX.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Spécialisation 1 ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/psychologie-psychopathologie-clinique-psychanalytique-K2NDL4CM.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Projet Informatique (Java) ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/informatique-K2VO937D.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module CYBERSECURITE AVANCEE ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/informatique-K2NDIF4R.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Médecine génomique et son organisation en France » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/ethique-K5DXG7F5.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Technologies numériques et web 1 : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-etrangeres-appliquees-K2VO09BK.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Gestion des ERP » ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/metiers-des-etudes-du-conseil-et-de-l-intervention-K2VOC5NX.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Analyse critique des médias ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/lettres-et-humanites-K2VO886P.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Arts et Société Langue C Allemand » ?",
+    "required": [
+      "1"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-etrangeres-appliquees-K2VO09BK.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Expertises en études et conseils 1 ?",
+    "required": [
+      "9"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sociologie-K2NDI4YF.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Chimie Générale (Théorie) : combien de crédits ?",
+    "required": [
+      "5"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/chimie-K44IUHSI.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Physics of natural and contaminated sites » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sciences-de-la-terre-et-des-planetes-environnement-K2VO46EI.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Projet professionnel personnel » ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/management-K2NDHYBC.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Stage (100h min) ?",
+    "required": [
+      "6"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/entrainement-et-optimisation-de-la-performance-sportive-K5C82DFN.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Entreprises et participations publiques ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/droit-public-K5Z3IUH7.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Epidémiologie clinique ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-pour-la-sante-K2VO67R0.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien de crédits vaut « Logiques pour les bases de données » ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/informatique-K2NDIF4R.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "UE Statistiques inférentielles / Comparaison de données : combien de crédits ?",
+    "required": [
+      "3"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-de-l-education-et-de-la-formation-K56MSQV8.html",
+    "avoid": []
+  },
+  {
+    "group": "crédits",
+    "question": "Combien d’ECTS pour le module Le monde au prisme des techniques et des objets ?",
+    "required": [
+      "2"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Métiers de l'enseignement, de l'éducation et de la formation (MEEF), encadrement éducatif ?",
+    "required": [
+      "Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/metiers-de-l-enseignement-de-l-education-et-de-la-formation-meef-encadrement-educatif-K56MVH3L.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Approche interdisciplinaire de la recherche et de l'enseignement ?",
+    "required": [
+      "LPI - Learning Planet Institute"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/approche-interdisciplinaire-de-la-recherche-et-de-l-enseignement-K2VOCNYM.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Doctorat Ecole Doctorale 261 - Cognition, Comportement, Conduites Humaines ?",
+    "required": [
+      "Site Boulogne"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/doctorat-SPD/sciences-humaines-et-sociales-SHS/ecole-doctorale-261-cognition-comportement-conduites-humaines-K5S9ZYUG.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Métiers de la gestion et de la comptabilité : révision comptable ?",
+    "required": [
+      "Site Pajol"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/droit-economie-gestion-DEG/metiers-de-la-gestion-et-de-la-comptabilite-revision-comptable-K2NDLV1F.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Sciences du langage ?",
+    "required": [
+      "Campus des Grands Moulins Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/sciences-du-langage-K2VO6CVX.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Intervention sociale : accompagnement social ?",
+    "required": [
+      "Site Mirabeau"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/sciences-humaines-et-sociales-SHS/intervention-sociale-accompagnement-social-K2NDPGVF.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Ethique ?",
+    "required": [
+      "Site des Cordeliers"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/ethique-K5DXG7F5.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Psychologie : Neuropsychologie ?",
+    "required": [
+      "Site Boulogne"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/psychologie-neuropsychologie-M4QTSDOD.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Métiers de l'enseignement, de l'éducation et de la formation (MEEF), pratiques et ingénierie de la formation ?",
+    "required": [
+      "Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/metiers-de-l-enseignement-de-l-education-et-de-la-formation-meef-pratiques-et-ingenierie-de-la-formation-K56MVHP2.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Langues, littératures et civilisations étrangères et régionales - Langues et civilisations de l’Asie Orientale ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/arts-lettres-langues-ALL/langues-litteratures-et-civilisations-etrangeres-et-regionales-langues-et-civilisations-de-l-asie-orientale-K2VO5W1I.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence STAPS - Activités Physiques Adaptées – Santé (APAS) ?",
+    "required": [
+      "Site Lacretelle"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/staps-activites-physiques-adaptees-sante-apas-KI4GE152.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Toxicologie et écotoxicologie ?",
+    "required": [
+      "Campus des Grands Moulins Site Observatoire"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/toxicologie-et-ecotoxicologie-K2VOC12D.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Métiers de l’électricité et de l’énergie ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/sciences-technologies-sante-STS/metiers-de-l-electricite-et-de-l-energie-K3OJVHKV.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Economie appliquée ?",
+    "required": [
+      "Site Malakoff - Porte de Vanves"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/economie-appliquee-K2NDI6AN.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en PASS & LAS Licences \"Accès Santé\" - LAS ?",
+    "required": [
+      "Site Villemin Site Bichat"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/parcours-specifique-et-licence-acces-sante-pass-las-PASS/tous-domaines-de-formation-TDF/licences-acces-sante-las-KI01Y9LH.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Mathématiques ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/mathematiques-K2VO7KGX.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Histoire, civilisations, patrimoine ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/histoire-civilisations-patrimoine-K2VNW9AR.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Quel est le niveau d’entrée en Double licence Mathématiques ?",
+    "required": [
+      "Bac"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/mathematiques-K44ISYE5.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Sciences de la vie et de la Terre ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-de-la-vie-et-de-la-terre-K2VOD5SP.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Quel est le niveau d’entrée en Double licence Chimie ?",
+    "required": [
+      "Bac"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/chimie-K44IUHSI.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Métiers de la GRH : assistant ?",
+    "required": [
+      "Site Mirabeau"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/droit-economie-gestion-DEG/metiers-de-la-grh-assistant-K2NDJBF1.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Quel est le niveau d’entrée en Doctorat Ecole Doctorale 660 - Sciences du langage ?",
+    "required": [
+      "Bac+5"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/doctorat-SPD/sciences-humaines-et-sociales-SHS/ecole-doctorale-660-sciences-du-langage-K67WT0UK.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Métiers de l'enseignement, de l'éducation et de la formation (MEEF), 2e degré - Arts, Lettres, Langues ?",
+    "required": [
+      "Campus des Grands Moulins Site Lacretelle"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/metiers-de-l-enseignement-de-l-education-et-de-la-formation-meef-2e-degre-arts-lettres-langues-K4E69XE1.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Sciences de la Terre ?",
+    "required": [
+      "Site Cuvier"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-de-la-terre-K2VO9J0T.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Sciences de la vie ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-de-la-vie-K2VOD4MO.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Master Risques et Environnement / Sciences Sociales - Parcours Ingénierie des Risques et des Crises (Master - IRC) ?",
+    "required": [
+      "Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/master-risques-et-environnement-sciences-sociales-parcours-ingenierie-des-risques-et-des-crises-master-irc-K5QUCTSM.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Droit international ?",
+    "required": [
+      "Site Malakoff - Porte de Vanves"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/droit-international-K5CM44AI.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Industries pharmaceutiques, cosmétologiques et de santé : gestion, production et valorisation ?",
+    "required": [
+      "Site Observatoire"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/sciences-technologies-sante-STS/industries-pharmaceutiques-cosmetologiques-et-de-sante-gestion-production-et-valorisation-K2NDJQ7L.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Métiers du décisionnel et de la statistique ?",
+    "required": [
+      "Site Mirabeau"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/sciences-technologies-sante-STS/metiers-du-decisionnel-et-de-la-statistique-K2NDIRMZ.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence professionnelle Métiers du livre : édition et commerce du livre ?",
+    "required": [
+      "Site Mirabeau"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/sciences-humaines-et-sociales-SHS/metiers-du-livre-edition-et-commerce-du-livre-K2NDPT19.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Langues étrangères appliquées ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-etrangeres-appliquees-K2VO09BK.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Quel est le niveau d’entrée en Double licence Sciences de la Terre ?",
+    "required": [
+      "Bac"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/sciences-de-la-terre-K4E69NR2.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Gestion des ressources humaines ?",
+    "required": [
+      "Site Malakoff - Porte de Vanves"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/gestion-des-ressources-humaines-K2NDKUCU.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Quel est le niveau d’entrée en Double licence Histoire ?",
+    "required": [
+      "Bac"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-humaines-et-sociales-SHS/histoire-K4E6AYTM.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Didactique des langues ?",
+    "required": [
+      "Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/didactique-des-langues-K2NDOEL2.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Informatique et applications ?",
+    "required": [
+      "Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/informatique-et-applications-K56TSP07.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Droit comparé ?",
+    "required": [
+      "Site Malakoff - Porte de Vanves"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/droit-compare-K2NDQ151.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Licence Sciences sociales ?",
+    "required": [
+      "Campus Saint Germain des Prés"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/sciences-sociales-K49QYCCP.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Langues, littératures et civilisations étrangères et régionales – Etudes anglophones ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-litteratures-et-civilisations-etrangeres-et-regionales-etudes-anglophones-K2VO577S.html",
+    "avoid": []
+  },
+  {
+    "group": "fiches",
+    "question": "Sur quel campus étudie-t-on en Master Histoire et philosophie des sciences ?",
+    "required": [
+      "Campus des Grands Moulins"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/histoire-et-philosophie-des-sciences-K2VOBU3B.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Sciences du langage, que propose le semestre 1 ?",
+    "required": [
+      "Linguistique générale"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/sciences-du-langage-K2VO6CVX.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Ethique, que propose le semestre 1 ?",
+    "required": [
+      "Repères théoriques et fondements de l'éthique contemporaine"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/ethique-K5DXG7F5.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Psychologie : Neuropsychologie, que propose le semestre 1 ?",
+    "required": [
+      "Théories et modèles cognitifs"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/psychologie-neuropsychologie-M4QTSDOD.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Langues, littératures et civilisations étrangères et régionales - Langues et civilisations de l’Asie Orientale, que propose le semestre 1 ?",
+    "required": [
+      "Vocabulaire"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/arts-lettres-langues-ALL/langues-litteratures-et-civilisations-etrangeres-et-regionales-langues-et-civilisations-de-l-asie-orientale-K2VO5W1I.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence STAPS - Activités Physiques Adaptées – Santé (APAS), que propose le semestre 1 ?",
+    "required": [
+      "Histoire des APS : de l’Antiquité aux sports modernes"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/staps-activites-physiques-adaptees-sante-apas-KI4GE152.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Toxicologie et écotoxicologie, que propose le semestre 1 ?",
+    "required": [
+      "Toxicologie générale et réglementaire (ToxGenR)"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/toxicologie-et-ecotoxicologie-K2VOC12D.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Economie appliquée, que propose le semestre 1 ?",
+    "required": [
+      "Data science: Dimension reduction, application with Python"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/economie-appliquee-K2NDI6AN.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Mathématiques, que propose le semestre 1 ?",
+    "required": [
+      "Polynômes et arithmétique"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/mathematiques-K2VO7KGX.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Histoire, civilisations, patrimoine, que propose le semestre 1 ?",
+    "required": [
+      "Histoire et anthropologie des sociétés du monde romain"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/histoire-civilisations-patrimoine-K2VNW9AR.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Double licence Mathématiques, que propose le semestre 1 ?",
+    "required": [
+      "Mathematiques élémentaires 1"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/mathematiques-K44ISYE5.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Double licence Chimie, que propose le semestre 1 ?",
+    "required": [
+      "Chimie Générale 1"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/chimie-K44IUHSI.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En BUT Information-Communication (InfoCom), que propose le semestre 1 ?",
+    "required": [
+      "Réaliser une synthèse documentaire à propos d'une organisation"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/bachelor-universitaire-de-technologie-BUT/sciences-humaines-et-sociales-SHS/information-communication-infocom-KI4BVSS6.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Sciences de la Terre, que propose le semestre 1 ?",
+    "required": [
+      "Actualité en sciences de la Terre"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-de-la-terre-K2VO9J0T.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Sciences de la vie, que propose le semestre 1 ?",
+    "required": [
+      "Modélisation mathématique en biologie.1"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-technologies-sante-STS/sciences-de-la-vie-K2VOD4MO.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Droit international, que propose le semestre 1 ?",
+    "required": [
+      "Droit fiscal international et européen"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/droit-international-K5CM44AI.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence professionnelle Industries pharmaceutiques, cosmétologiques et de santé : gestion, production et valorisation, que propose le semestre 5 ?",
+    "required": [
+      "Physiologie Grandes pathologies, démarche préventive, limites du conseil, limite santé, bien-être, déontologie"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-professionnelle-DP/sciences-technologies-sante-STS/industries-pharmaceutiques-cosmetologiques-et-de-sante-gestion-production-et-valorisation-K2NDJQ7L.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Langues étrangères appliquées, que propose le semestre 1 ?",
+    "required": [
+      "Cultural tourism langage"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-etrangeres-appliquees-K2VO09BK.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Double licence Sciences de la Terre, que propose le semestre 1 ?",
+    "required": [
+      "Géosciences à l'heure de l'Anthropocène 1"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/sciences-de-la-terre-K4E69NR2.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Gestion des ressources humaines, que propose le semestre 1 ?",
+    "required": [
+      "Management et Stratégie"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/gestion-des-ressources-humaines-K2NDKUCU.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Double licence Histoire, que propose le semestre 1 ?",
+    "required": [
+      "Tous les enseignements sont délivrés à l'Université de Bielefeld"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-humaines-et-sociales-SHS/histoire-K4E6AYTM.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Didactique des langues, que propose le semestre 1 ?",
+    "required": [
+      "Histoire de la didactique du Français Langue Etrangère et Seconde"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/didactique-des-langues-K2NDOEL2.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Droit comparé, que propose le semestre 1 ?",
+    "required": [
+      "Droit bancaire"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/droit-compare-K2NDQ151.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Sciences sociales, que propose le semestre 1 ?",
+    "required": [
+      "Introdution à la sociologie I"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/sciences-sociales-K49QYCCP.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Langues, littératures et civilisations étrangères et régionales – Etudes anglophones, que propose le semestre 2 ?",
+    "required": [
+      "Art in context I"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/langues-litteratures-et-civilisations-etrangeres-et-regionales-etudes-anglophones-K2VO577S.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Histoire et philosophie des sciences, que propose le semestre 1 ?",
+    "required": [
+      "Introduction à la philosophie des sciences"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/histoire-et-philosophie-des-sciences-K2VOBU3B.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Economie de la santé, que propose le semestre 1 ?",
+    "required": [
+      "Dimension reduction, application with Python"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/economie-de-la-sante-K2NDO6WV.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Physique fondamentale et applications, que propose le semestre 1 ?",
+    "required": [
+      "Physique quantique I (introduction)"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Double licence Langues, littératures et civilisations étrangères et régionales - Langues et civilisations de l’Asie Orientale, que propose le semestre 1 ?",
+    "required": [
+      "Vocabulaire"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/arts-lettres-langues-ALL/langues-litteratures-et-civilisations-etrangeres-et-regionales-langues-et-civilisations-de-l-asie-orientale-M4L3SAH3.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Psychologie clinique, psychopathologie et psychologie de la santé, que propose le semestre 2 ?",
+    "required": [
+      "Bloc options"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/psychologie-clinique-psychopathologie-et-psychologie-de-la-sante-K2NDHKBS.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Contrôle de gestion et audit organisationnel, que propose le semestre 1 ?",
+    "required": [
+      "Analyse et stratégie financière"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/droit-economie-gestion-DEG/controle-de-gestion-et-audit-organisationnel-K2NDMCO7.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Cinéma et audiovisuel, que propose le semestre 1 ?",
+    "required": [
+      "Méthodologie du mémoire et de la recherche"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/arts-lettres-langues-ALL/cinema-et-audiovisuel-K2VO7AVS.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En BUT Gestion des entreprises et des administrations (GEA), que propose le semestre 1 ?",
+    "required": [
+      "Situer une organisation dans son environnement"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/bachelor-universitaire-de-technologie-BUT/droit-economie-gestion-DEG/gestion-des-entreprises-et-des-administrations-gea-KI4CCOWE.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Master Sciences sociales, que propose le semestre 1 ?",
+    "required": [
+      "Corps, sorcellerie et efficacité symbolique"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-humaines-et-sociales-SHS/sciences-sociales-K2NDH30S.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En Licence Psychologie, que propose le semestre 1 ?",
+    "required": [
+      "Psychologie clinique 1"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/psychologie-K2NDLZCV.html",
+    "avoid": []
+  },
+  {
+    "group": "cours",
+    "question": "En BUT Informatique (Info), que propose le semestre 1 ?",
+    "required": [
+      "Implémentation d'un besoin client"
+    ],
+    "source": "https://odf.u-paris.fr/fr/offre-de-formation/bachelor-universitaire-de-technologie-BUT/sciences-technologies-sante-STS/informatique-info-KI4CAG12.html",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quelles sont les dates d'ouverture des inscriptions ?",
+    "required": [
+      "Les dates varient selon votre situation "
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, mes données personnelles (nom, prénom ou date de naissance) comportent une erreur. Comment puis-je demander une modification ?",
+    "required": [
+      "Si vous n’avez pas encore réalisé votre "
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quelle est la date de ma rentrée ?",
+    "required": [
+      "Les dates de rentrée seront publiées fin"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si, lors de mon identification sur PJ WEB, il est indiqué que je n’ai aucune pièce à déposer ?",
+    "required": [
+      "Si vous avez été inscrite, inscrits à l’"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si je n’ai pas reçu le mail de laissez-passer m’autorisant à m’inscrire en ligne ?",
+    "required": [
+      "Pensez à vérifier vos courriers indésira"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment modifier mon inscription pédagogique (cours, horaires, groupes de TD/TP, etc.) ?",
+    "required": [
+      "Pour toute demande de modification de vo"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si le message « Aucune inscription ne peut vous être proposée par le web pour l’année en cours » s’affiche lors de mon inscription en ligne ?",
+    "required": [
+      "Ce message peut s’afficher dans les cas "
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment accéder à IZLY ?",
+    "required": [
+      "IZLY est une solution de paiement sans c"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quel est le lien pour déposer les pièces justificatives ?",
+    "required": [
+      "Suite à votre inscription administrative"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si une de mes pièces justificatives est refusée ?",
+    "required": [
+      "Reconnectez-vous à l’application PJ WEB "
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si j’ai été déconnecté au moment du paiement de mon inscription ?",
+    "required": [
+      "Selon le moment où la déconnexion est su"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si le message « Utilisateur inconnu » s’affiche lors de mon inscription en ligne ?",
+    "required": [
+      "Ce message peut s’afficher dans les cas "
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment obtenir une quittance de paiement ?",
+    "required": [
+      "À l’issue de votre inscription administr"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quel est le montant des droits d’inscription ?",
+    "required": [
+      "Étudiante, étudiants intracommunautaire\n"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si ma carte étudiante est défectueuse ?",
+    "required": [
+      "Les demandes de duplicata de carte étudi"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si mon numéro CVEC n’est pas reconnu lors de mon inscription en ligne ?",
+    "required": [
+      "Vous devez vérifier les éléments suivant"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quand doit-on déposer les pièces justificatives ?",
+    "required": [
+      "Afin de finaliser votre inscription admi"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment consulter ma messagerie étudiante ?",
+    "required": [
+      "L’Université Paris Cité met à votre disp"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment obtenir un certificat de scolarité ?",
+    "required": [
+      "À l’issue de votre inscription administr"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si j’ai trop payé ou pas assez payé lors de mon inscription en ligne ?",
+    "required": [
+      "Quelque soit la situation, signalez la s"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment obtenir ma carte étudiante ?",
+    "required": [
+      "À l’issue de votre inscription administr"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quelle est la liste des pièces justificatives à fournir ?",
+    "required": [
+      "La liste des pièces justificatives varie"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, dans quel cas et comment me faire rembourser la CVEC ?",
+    "required": [
+      "Vous pouvez demander le remboursement de"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si je suis admis via Parcoursup, eCandidat ou Mon Master mais que je n’arrive pas à m’inscrire ?",
+    "required": [
+      "Parcoursup :\nVérifiez que vous avez bien"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, suis-je concernée, concerné par le paiement de la CVEC si je suis boursière, boursier ?",
+    "required": [
+      "Non. Si vous êtes boursière, boursier po"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, pourquoi faire un stage ?",
+    "required": [
+      "Effectuer un stage est souvent une étape"
+    ],
+    "source": "https://u-paris.fr/faire-un-stage/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, qu’est-ce qu’un stage ?",
+    "required": [
+      "Le stage est une période temporaire de m"
+    ],
+    "source": "https://u-paris.fr/faire-un-stage/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, comment prendre rendez-vous avec un conseiller via l’Espace Carrière Étudiant ?",
+    "required": [
+      "Grâce au module « Rendez-vous », vous po"
+    ],
+    "source": "https://u-paris.fr/nouveau-lespace-carriere-des-etudiants/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, pourquoi une seule formation m’est-elle proposée alors que je suis AJAC ou inscrit en double diplôme ?",
+    "required": [
+      "Si vous êtes AJAC\nAJAC L1/L2 : l’inscrip"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, où puis-je trouver le lien pour m’inscrire en ligne ?",
+    "required": [
+      "Le lien d’inscription en ligne est dispo"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, qu’est-ce qu’une inscription pédagogique ?",
+    "required": [
+      "L’inscription pédagogique correspond à l"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, où trouver mon numéro INE/INES/BEA et que faire s’il n’est pas reconnu ?",
+    "required": [
+      "Trouver mon numéro INE/INES/BEA\nL’INE (I"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, que faire si je rencontre un problème avec APO-Connect lors de ma première inscription à UPCité ?",
+    "required": [
+      "Vérifiez attentivement les informations "
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quelles sont les étapes de mon inscription ?",
+    "required": [
+      "Pour une première inscription à l’Univer"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  },
+  {
+    "group": "FAQ",
+    "question": "Bonjour, quels sont les modes de paiement possibles pour les droits d’inscription ?",
+    "required": [
+      "Le paiement des droits d’inscription s’e"
+    ],
+    "source": "https://u-paris.fr/faq-inscriptions/",
+    "avoid": []
+  }
+]
